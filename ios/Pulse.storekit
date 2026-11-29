@@ -1,0 +1,29 @@
+{
+  "identifier" : "8F1C2A7E-5B3D-4E21-9A6C-PULSE0000001",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "6740000001",
+      "localizations" : [
+        {
+          "description" : "Every widget size, usage history, full activity log, insights, alerts and themes.",
+          "displayName" : "Pulse Pro",
+          "locale" : "en_GB"
+        }
+      ],
+      "productID" : "pulse.pro.unlock",
+      "referenceName" : "Pulse Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_GB",
+    "_storefront" : "GBR",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 3, "minor" : 0 }
+}
